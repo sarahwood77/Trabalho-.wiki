@@ -1,4 +1,4 @@
 |  ID  | Second Header|          |
 | ---| -------------|--------- |
-|    | Content Cell |          |
-|  | Content Cell |          |
+|FR-01| Content Cell |          |
+|FR-02| Content Cell |          |
