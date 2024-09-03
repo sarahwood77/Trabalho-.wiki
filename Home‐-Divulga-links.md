@@ -10,8 +10,9 @@ REQUISITOS FUNCIONAIS
 
 REQUISITOS NÃO- FUNCIONAIS
 
-| TIPO           | DESCRIÇÃO     |
-| -------------  | ------------- |
-| DESEMPENHO     | Content Cell  |
-| SEGURANÇA      | Content Cell  |
-| DISPONIBILIDADE|               |
+| TIPO           | DESCRIÇÃO                                                                     |
+| -------------  | ----------------------------------------------------------------------------- |
+| DESEMPENHO     | Funcionará após segundos ao entrar no site, mas dependerá da Internet também. |
+| SEGURANÇA      |Os conteúdos serão acessados apenas após o cadastro do estudante.              |
+| DISPONIBILIDADE| Facilidade e simplicidade, sendo necessário apenas a conectividade à rede.    |
+| VISIBILIDADE   | Página simples feita no CSS, bem organizada e dividida aos nichos.            |
